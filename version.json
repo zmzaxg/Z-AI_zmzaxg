@@ -1,8 +1,22 @@
 {
-  "latest": "2.6.35",
-  "updatedAt": "2026-12-23T17:15:00+08:00",
+  "name": "Agnes Node 网关（备用更新源）",
+  "latest": "2.6.36",
+  "updatedAt": "2026-12-23T17:30:00+08:00",
   "source": "github-backup",
   "versions": [
+    {
+      "version": "2.6.36",
+      "type": "update",
+      "file": "agnes-gateway-v2.6.36-update.zip",
+      "url": "https://img.zmzaxg.eu.org/file/files/agnes-gateway-v2.6.36-update.zip",
+      "fallbackUrl": "https://raw.githubusercontent.com/zmzaxg/Z-AI_zmzaxg/main/agnes-gateway-v2.6.36-update.zip",
+      "fullUrl": "https://img.zmzaxg.eu.org/file/files/agnes-gateway-v2.6.36-deploy.zip",
+      "fullFile": "agnes-gateway-v2.6.36-deploy.zip",
+      "size": 45443230,
+      "sha256": "26836d24ac018caa0978c4f0cfd362bda38e28842dd84b816a96e351666c2e73",
+      "notes": "基于 2.6.31 干净基线：白边更透明、随机色彩减淡至 30%（仅减淡不加深）；新增 GitHub 备用更新源（Z-AI_zmzaxg）+ 图床直链清单 + 更新探测自动实测并走可用代理（无可用代理直连）",
+      "releasedAt": "2026-12-23T17:30:00+08:00"
+    },
     {
       "version": "2.6.35",
       "type": "update",
@@ -13,8 +27,8 @@
       "fullFile": "agnes-gateway-v2.6.35-deploy.zip",
       "size": 45441782,
       "sha256": "2fe002b5357083f44180229cbbacc4927903b63d5fbcf576c8b3b199f1a8bfd3",
-      "notes": "基于 2.6.31 干净基线：白边再透明、随机色彩减淡至当前 30%（仅减淡不加深）；新增 GitHub 备用更新源、图床直链与代理自动探测",
-      "releasedAt": "2026-12-23T17:15:00+08:00"
+      "notes": "基于 2.6.31 干净基线：白边更透明、随机色彩减淡至当前 30%（仅减淡不加深）",
+      "releasedAt": "2026-12-23T16:30:00+08:00"
     }
   ]
 }
