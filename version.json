@@ -18,19 +18,6 @@
       "releasedAt": "2026-12-23T17:35:00+08:00"
     },
     {
-      "version": "2.6.36",
-      "type": "update",
-      "file": "agnes-gateway-v2.6.36-update.zip",
-      "url": "https://img.zmzaxg.eu.org/file/files/agnes-gateway-v2.6.36-update.zip",
-      "fallbackUrl": "https://raw.githubusercontent.com/zmzaxg/Z-AI_zmzaxg/main/agnes-gateway-v2.6.36-update.zip",
-      "fullUrl": "https://img.zmzaxg.eu.org/file/files/agnes-gateway-v2.6.36-deploy.zip",
-      "fullFile": "agnes-gateway-v2.6.36-deploy.zip",
-      "size": 45443230,
-      "sha256": "26836d24ac018caa0978c4f0cfd362bda38e28842dd84b816a96e351666c2e73",
-      "notes": "新增 GitHub 备用源 + 图床直链清单 + 更新探测自动走可用代理",
-      "releasedAt": "2026-12-23T17:16:00+08:00"
-    },
-    {
       "version": "2.6.35",
       "type": "update",
       "file": "agnes-gateway-v2.6.35-update.zip",
